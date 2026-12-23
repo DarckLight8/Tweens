@@ -1,0 +1,1 @@
+//tween(id, "image_xscale", 4, tween_animation.bounce);
