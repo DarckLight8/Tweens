@@ -32,6 +32,8 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"texto","filters":[],"listItems":[],"multiselect":false,"name":"texto","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"texto\"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"cor1","filters":[],"listItems":[],"multiselect":false,"name":"cor1","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"$FF0000FF","varType":7,},
+    {"$GMObjectProperty":"v2","%Name":"cor2","filters":[],"listItems":[],"multiselect":false,"name":"cor2","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"$FF00FF00","varType":7,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
